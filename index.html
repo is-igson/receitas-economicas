@@ -431,6 +431,12 @@
         min-width: 55px;
       }
     }
+  
+    /* Ajuste para PC: fotos das receitas em altura uniforme */
+    @media (min-width: 769px) {
+      .recipe-grid { grid-template-columns: repeat(3, 1fr); }
+      .recipe img { height: 200px !important; object-fit: cover; }
+    }
   </style>
 </head>
 
